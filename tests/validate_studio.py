@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate ohqs-change-order-and-draw-schedule-studio bundled OHQS v1.10.0 data, DOM safety, and link hygiene."""
+"""Validate ohqs-change-order-and-draw-schedule-studio bundled OHQS v1.11.0 data, DOM safety, and link hygiene."""
 
 from __future__ import annotations
 
@@ -13,11 +13,7 @@ SITE = ROOT / "site"
 EXCLUDED_STATES = {"UT", "NJ", "CT", "RI", "ID"}
 EXCLUDED_OVERLAY_CITIES = {
     ("Phoenix", "AZ"),
-    ("San Francisco", "CA"),
     ("Tampa", "FL"),
-    ("Minneapolis", "MN"),
-    ("Sacramento", "CA"),
-    ("Orlando", "FL"),
 }
 REQUIRED_LINKS = [
     "https://instabids.ai/us/tools/contractor-written-scope-and-change-order-builder",
@@ -47,12 +43,12 @@ def main() -> None:
     total_excl = sum(len(t["exclusions"]) for t in five_mod)
     assert total_scope >= 250, f"Expected >=250 5-module scope items, got {total_scope}"
     assert total_excl >= 170, f"Expected >=170 5-module exclusions, got {total_excl}"
-    assert len(overlays) == 71, f"Expected 71 overlays, got {len(overlays)}"
+    assert len(overlays) == 75, f"Expected 75 overlays, got {len(overlays)}"
 
     states = {o["state"] for o in overlays}
     cities = {(o["city"], o["state"]) for o in overlays}
     assert len(states) == 46 and "DC" in states, f"Expected 46 jurisdictions, got {len(states)}"
-    assert len(cities) == 57, f"Expected 57 cities, got {len(cities)}"
+    assert len(cities) == 61, f"Expected 61 cities, got {len(cities)}"
     assert not (states & EXCLUDED_STATES), f"Excluded state leaked: {states & EXCLUDED_STATES}"
     assert not (cities & EXCLUDED_OVERLAY_CITIES), f"Held/in_audit city leaked: {cities & EXCLUDED_OVERLAY_CITIES}"
 
