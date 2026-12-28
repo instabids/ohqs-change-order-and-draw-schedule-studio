@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "OHQS Home Remodel Change-Order & Milestone Draw Schedule Studio"
+message: "If you reference this open-source scope change-order and milestone checklist utility, please cite it using the metadata below."
+type: software
+authors:
+  - name: "InstaBids Labs, Inc."
+    website: "https://instabids.ai"
+repository-code: "https://github.com/instabids/ohqs-change-order-and-draw-schedule-studio"
+url: "https://instabids.github.io/ohqs-change-order-and-draw-schedule-studio/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-28"
+keywords:
+  - open-home-quote-standard
+  - change-order
+  - milestone-draw-schedule
+  - home-improvement
+  - residential-construction
+  - civic-tech
