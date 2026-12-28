@@ -1,6 +1,6 @@
 {
   "projectTitle": "OHQS Change-Order & Milestone Draw Schedule Studio",
-  "description": "Zero-dependency, zero-cookie, zero-fetch client-side Home Remodel Change-Order & Milestone Draw Schedule Studio powered by bundled OHQS v1.16.0 (91 published trade packs, 89 live 5-module packs, 77 municipal overlays across 45 U.S. states + DC).",
+  "description": "Zero-dependency, zero-cookie, zero-fetch client-side Home Remodel Change-Order & Milestone Draw Schedule Studio powered by bundled OHQS v1.17.0 (95 published trade packs, 93 live 5-module packs, 77 municipal overlays across 45 U.S. states + DC).",
   "folders": ["site", "scripts", "tests"],
   "rules": [
     "All change-order deltas and milestone draw schedules track physical scope, schedule days, inspection checkpoints, and photo-proof gates only — never invented dollar prices, fees, or payment percentages.",
